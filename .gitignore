@@ -1,0 +1,27 @@
+# Frontend
+quote-app-full/node_modules/
+quote-app-full/dist/
+quote-app-full/dist-ssr/
+quote-app-full/.output/
+quote-app-full/.vinxi/
+quote-app-full/.tanstack/
+quote-app-full/.nitro/
+quote-app-full/*.local
+quote-app-full/.env
+quote-app-full/.wrangler/
+quote-app-full/.dev.vars
+
+# Backend
+quote-backend/quote-backend/.venv/
+quote-backend/quote-backend/venv/
+quote-backend/quote-backend/__pycache__/
+quote-backend/quote-backend/*.pyc
+quote-backend/quote-backend/quotes.db
+quote-backend/quote-backend/.env
+
+# General / IDEs
+.vscode/
+.idea/
+.DS_Store
+*.log
+.workspace/
